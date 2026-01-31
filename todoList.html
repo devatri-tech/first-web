@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Todo List</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter Task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+
+
+
+    <script>
+        function addTask(){
+            const input = document.getElementById("taskInput");
+            const list = document.getElementById("taskList");
+
+            if(input.value === ""){
+                alert("Abee likh toh pehlee.....");
+                return;
+            }
+
+            const li = document.createElement("li");
+            const span = document.createElement("span");
+            span.textContent = input.value;
+            // li.textContent = input.value;
+
+
+            // edit button**
+
+            const editBtn = document.createElement("button");
+            editBtn.textContent = "Edit Button";
+
+            editBtn.onclick = function(){
+                const newTask = prompt("Enter your task",ṣ);
+                if(newTask !== null && newTask !== ""){
+                    span.textContent = newTask;
+                }
+            }
+
+            
+
+            const btn = document.createElement("button");
+
+            btn.textContent = "Remove";
+
+            btn.onclick = function(){
+                list.removeChild(li);
+            }
+            li.appendChild(btn);
+            list.appendChild(li);
+            li.appendChild(span);
+            li.appendChild(editBtn);
+
+            input.value = "";
+        }
+    </script>
+
+</body>
+</html>

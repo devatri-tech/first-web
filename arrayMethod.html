@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array's Method</title>
+</head>
+<body>
+
+    <script>
+
+        // push**
+        // let array = [1,2,3,4,5,6];
+
+        // array.push(0,7,8);
+
+        // console.log(array);
+
+
+
+        // pop**
+
+        // let array = [1,2,3,4,5,6];
+
+        // array.pop();
+
+        // console.log(array);
+
+
+        // unshift**
+
+        // let array = [1,2,3,4,5,6];
+
+        // array.unshift(0);
+
+        // console.log(array);
+
+        // shift**
+
+        //  let array = [1,2,3,4,5,6];
+
+        // array.shift();
+
+        // console.log(array);
+
+
+        // slice**
+        // let array = [1,2,3,4,5,6];
+
+        // let newArr = array.slice(1,4);
+
+        // console.log(array);
+        // console.log(newArr);
+
+        // splice**
+
+        // let array = [1,2,3,4,5,6];
+
+        // array.splice(2,2,10,11);
+        // array.splice(5,1)
+
+        // console.log(array);
+        // console.log(newArr);
+
+
+        // includes**
+
+        // let arr = [10,20,30,40,50,60];
+
+        // console.log(arr.includes(10))
+
+        // if(arr.includes(10)){
+        //     console.log("value 10 is in the array..")
+        // }else{
+        //     console.log("value 10 is not in the array..")
+        // }
+
+        // indexOf**
+
+        // let arr = [10,20,30,40,50,60];
+        // console.log(arr.indexOf(50))
+
+        // lastIdexOf**
+
+        // let arr = [10,20,10,40,10,20];
+        // console.log(arr.lastIndexOf(10))
+
+        // find**
+
+        // function xyz(){
+        //     console.log("hello")
+        // }
+
+         
+
+        //  let arr = [10,20,10,40,10,20];
+        //  let arr2 = [1,2,3,4,5,6,7,8]
+        // console.log(arr.find((val,ind) => val >20 ))
+        // console.log(arr.find((val,ind) => val >=20 ))
+        // console.log(arr2.find((val,ind) => val % 2 === 0 ))
+
+        // some**
+        
+        //  let arr = [1,2,3,4,5,6,7,8];
+       
+        // console.log(arr.some((val,ind) => val > 10 ))
+
+        // every**
+
+        // let arr = [1,2,3,4,5,6,7,8];
+    
+       
+        // console.log(arr.every((val,ind) => val >= 2 ))
+
+
+        // if(arr.every((val,ind) => val >= 2 )){
+        //     console.log("array satisfied condition!!")
+        // }
+        // else{
+        //     console.log("array not satisfied not condition!!")
+        // }
+    
+
+        // map**
+
+        // let nums = [1,2,3,4,5];
+
+        // let result = nums.map(val => val * 2)
+
+        // console.log(result);
+
+        // filter**
+
+        // let nums = [1,2,3,4,5];
+
+        // let evens = nums.filter(num => num % 2 !== 0);
+
+        // console.log(evens)
+
+
+        // reduce**
+
+    //     let nums = [1,2,3,4,5];
+
+    //     let total = nums.reduce((acum,curElem) => acum + curElem, 0)
+        
+    // console.log(total);1
+
+
+
+
+
+
+
+    // array method's in js***
+
+    // let number = [1,2,3,4,5,6];
+
+    // push**
+
+    // number.push(7);
+    // console.log(number);
+
+    // pop**
+
+    // number.pop();
+
+    // console.log(number)
+
+
+    // unshift**
+
+    // number.unshift(0);
+    // console.log(number);
+
+    // shift**
+
+    // number.shift();
+    // console.log(number);
+
+
+    // splice**
+
+    // number.splice(2,2,7,8);
+
+    // console.log(number)
+
+    // only remove**
+
+    //   number.splice(2,2);
+
+    // console.log(number)
+
+    // only adding**
+
+    //   number.splice(2,0,7,8,9);
+
+    // console.log(number)
+
+    // slice**
+
+//   let newArr =  number.slice(2,3)
+
+//   console.log(newArr)
+
+
+// concat()**
+
+// let boys = ["Aslam","Kunal","Asif","Nikhil",];
+
+// let girls = ["Neha","Tanya","Himanshi","Saloni"];
+
+// let others = ["Gulshan","faizaan"];
+
+// let students = girls.concat(boys).concat(others);  
+
+// console.log(students);
+
+
+// join()**
+// let boys = ["Aslam","Kunal","Asif","Nikhil",];
+
+// let str = boys.join(" ");
+
+// console.log(typeof(str));
+
+// console.log(str);
+
+
+// tostring()**
+// let boys = ["Aslam","Kunal","Asif","Nikhil"];
+// console.log(boys.toString());
+
+
+// flat()**
+
+// let num = [1,2,[3,4]];
+
+// console.log(num.flat());
+
+// sort()**
+// let arr = [7,1,5,2,4,6,3];
+
+// arr.sort();
+
+// console.log(arr);
+
+
+//  reverse()**
+
+ let arr = [10,20,30,40,50,60];
+
+ arr.reverse();
+
+ console.log(arr);
+
+
+
+// includes()**
+
+// let arr = [10,20,30,40,50,60];
+
+// console.log(arr.includes(70));
+
+
+// indexOf()**
+
+// let arr = [10,20,30,40,50,60];
+
+// console.log(arr.indexOf(60));
+
+// lastIndexOf()**
+
+// let arr = [10,20,30,40,50,60,20,50,40,60,20,40,50];
+
+// console.log(arr.lastIndexOf(10));
+
+
+// find()**
+
+// let arr = [10,20,30,50,60,20,50,40,60,20,40,50];
+
+// let mycondition = arr.find((val,ind) => val > 30);
+
+// console.log(mycondition);
+
+
+// some()**
+// let arr = [10,20,30,50,60,20,50,40,60,20,40,50];
+
+// let mycondition = arr.some((val,ind) => val > 30);
+
+// console.log(mycondition);
+
+
+// every()**
+
+// let arr = [10,20,30,50,60,20,50,40,60,20,40,50];
+
+// let mycondition = arr.every((val,ind) => val > 5);
+
+// console.log(mycondition);
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

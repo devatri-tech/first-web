@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .newClass{
+            color: orange;
+        }
+
+        .xyz{
+            color: blueviolet;
+        }
+
+        #box{
+            width: 300px;
+            padding: 20px;
+            background-color: lightgrey;
+            margin-top: 20px;
+            transform: 0.3s;
+        }
+
+        .dark{
+            background-color: black;
+            color: white;
+        } */
+    </style>
+</head>
+<body>
+
+    <h1 id="head1" class="head abc xyz">DOCUMENT OBJECT MODEL</h1>
+
+    <h1 class="head">This is a heading</h1>
+
+    <p id="para" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi vel recusandae vero facere dicta sunt? Nisi dolor molestiae ratione, architecto quisquam impedit accusamus corrupti nemo enim fugiat ad praesentium placeat. </p>
+
+    <button id="btn">Toggle Button</button>
+
+    <div id="box">
+        This is a sample box
+    </div>
+
+
+    <button id="button" onclick="abc()">Click Me</button>
+
+    <button id="yogesh">Yogesh Button</button>
+
+
+    <script>
+        
+        // DOM get methods***
+
+        // getElementById()**
+        // let x = document.getElementById("head1");
+
+        // console.log(x)
+
+        // getElementByClass()**
+
+        // let x = document.getElementsByClassName("head");
+
+        // console.log(x)
+
+
+        // getElementByTagName()**
+
+        
+        // let x = document.getElementsByTagName("h1");
+
+        // console.log(x)
+
+        
+        // querySelector()**
+
+        
+        // let x = document.querySelector("h1");
+
+        // console.log(x)
+
+
+        // querySelectorAll()**
+
+        // let x = document.querySelectorAll(".head");
+
+        // console.log(x)
+
+
+        // DOM update Methods***
+
+        // innerHTML**
+
+        // let x = document.querySelector("#head1").innerHTML = "<p>Hello DOM</p>";
+
+        // console.log(x)
+
+
+        // innerText**
+
+        // let x = document.querySelector("#head1").innerText = "Hello DOM";
+
+        // console.log(x)
+
+
+        // let x = document.querySelector("#head1").innerHTML = "Hello DOM";
+
+        // console.log(x)
+
+
+        // getAttribute()**
+
+        
+        // let x = document.querySelector("#head1").getAttribute("style")
+
+        // console.log(x)
+
+
+        // setAttribute()**
+
+        // let x = document.querySelector("#head1").setAttribute("style","color:yellow") ;
+
+        // console.log(x)
+
+
+        // removerAttribute()**
+
+        // let x = document.querySelector("#head1").removeAttribute("style") ;
+
+        // let y = document.querySelector("#head1").getAttribute("style") ;
+
+
+        // console.log(y)
+
+
+        // hasAttribute()**
+
+        // 
+        // let x = document.querySelector("#head1").removeAttribute("style") ;
+
+        // let y = document.querySelector("#head1").hasAttribute("style") ;
+
+
+        // console.log(y)
+
+
+
+        // DOM ClassList Methods**
+
+        // add*
+
+        // let x = document.querySelector("#head1").classList.add("newClass")
+
+        // console.log(x)
+
+
+        // remove**
+
+        
+        // let x = document.querySelector("#head1").classList.remove("xyz")
+
+        // console.log(x)
+
+
+           
+        // let x = document.querySelector("#head1").classList.toggle("xyz")
+
+        // console.log(x)
+
+
+        // const button = document.getElementById("btn");
+        // const box = document.getElementById("box");
+
+        // button.addEventListener("click",()=>{
+        //     box.classList.toggle
+        // })
+
+
+        // Change style of HTML Elements***
+
+    //    let heading = document.getElementById("head1");
+
+    //    heading.style.color = "red";
+    //    heading.style.backgroundColor = "yellow";
+
+
+        // Dom create methods***
+
+    //   let box = document.getElementById("box");  
+
+    //   let head =  document.createElement("h1");
+
+    //   head.textContent = "Hello I am right";
+
+    // append()**
+
+    //  box.append(head)
+
+
+    //   console.log(head)
+
+
+    // EventListener***
+
+//    function abc(){
+//     let button = document.getElementById("button");
+//     button.style.backgroundColor = "pink";
+//     button.style.width = "200px";
+//     button.style.height = "200px";
+//     button.style.background = "url(leaf.jpeg)";
+
+//    }
+
+
+
+//     let newButton = document.getElementById("newButton");
+
+//     newButton.addEventListener('click',()=>{
+//          newButton.style.backgroundColor = "pink";
+//     newButton.style.width = "200px";
+//     newButton.style.height = "200px";
+//     newButton.style.borderRadius = "50%"
+// //     button.style.background = "url(leaf.jpeg)";
+//     })
+
+
+// DOM STYLING**
+
+// let heading = document.getElementById("head1");
+
+// heading.style.color = "red";
+// heading.style.backgroundColor = "yellow";
+
+
+// DOM Creating Methods***
+
+// let box = document.getElementById("box");
+
+// let heading = document.createElement("h1");
+// // heading.innerText = "Hello I am yogesh"
+// heading.textContent = "Hello I am yogesh";
+
+
+
+// box.append(heading);
+
+// console.log(heading)
+
+
+// EventListener***
+
+
+// function abc(){
+//     let button = document.getElementById("button");
+//     button.style.backgroundColor = "red";
+//     button.style.width = "200px";
+//     button.style.height = "200px";
+//     button.style.borderRadius = "50%";
+// }
+
+
+let button = document.getElementById("yogesh");
+
+button.addEventListener('click',()=>{
+     button.style.backgroundColor = "red";
+    button.style.width = "200px";
+    button.style.height = "200px";
+    button.style.borderRadius = "50%";
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>
