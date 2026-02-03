@@ -1,0 +1,43 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    background-color: aqua;
+}
+
+.carousel{
+    position: relative;
+    width: 800px;
+    overflow: hidden;
+  
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide.active{
+    display: block;
+}
+
+.btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.prev{
+    left: 10px;
+}
+
+.next{
+    right: 10px;
+}
